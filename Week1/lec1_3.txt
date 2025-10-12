@@ -1,0 +1,30 @@
+date = Date and Time 
+cal = Calendar of a month 
+free = Memory stats 
+groups = Groups to which user belongs 
+file = What type of a file it is ?
+cd ~ = Change directory to the home directory
+date -R = RFC file 223 standard (this is the standard we use for email communication) 
+cal may 2009/ cal 5 2009/ cal May 2009 = calendar of any moth any year 
+ncal/ ncal may 2009/ ncal May 2009 = calendar in d/f orientation 
+free -h = to make it human readable 
+mkdir - make directory 
+chmod g-w level1 = to remove write permissions from group of file level1
+chmod g-x level1 = to remove executable permissions from group of file level1
+o-w = here o is for others 
+g-w = here g is for groups 
+u-w = here u is for users 
+o+ = to give access to others 
+o- = to remove access from others 
+chmod o-x level1 = to remove executable permissions from others of file level1
+chmod 700 level1 = read, write and executable permissions for owners and no permissions are there for groups or users
+touch file1 - to create file in the pwd
+cp file1 file2 = make a copy of file1 on the name of file2
+mv file2 .. = move file2 to the home directory 
+mv file2 file2a = rename the file2 to file2a 
+rm file1 = remove file1 
+alias rm = "rm -i" ==> instead of rm , we will write rm -i 
+whoami = Who am i ?
+less zoomlauncher = to read/execute/write in some protected files 
+
+
